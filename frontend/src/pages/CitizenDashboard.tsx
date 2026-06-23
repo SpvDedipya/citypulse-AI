@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
   User, Navigation, Share2, Bookmark,
-  AlertCircle, Sparkles, MapPin, Clock, Zap, CloudSun
+  Sparkles, MapPin, Clock, Zap, CloudSun, Fuel
 } from 'lucide-react';
 import CityMap from '../components/CityMap';
 import NavRail from '../components/NavRail';
