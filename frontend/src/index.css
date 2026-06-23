@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+/* ─── PHASE 6 — COMPLETE PRODUCT UX REARCHITECTURE (FINAL) ─── */
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+
+  /* Global Color Tokens */
+  --bg-app: #F8FAFC;        /* Light gray background */
+  --bg-surface: #FFFFFF;    /* Pure white */
+  
+  --primary: #2563EB;       /* Blue */
+  --secondary: #0F172A;     /* Dark slate */
+  --success: #22C55E;       /* Green */
+  --warning: #F59E0B;       /* Yellow/Orange */
+  --danger: #EF4444;        /* Red */
+  
+  --purple: #7C3AED;        /* Purple */
+  --orange: #F97316;        /* Orange */
+  
+  --border-color: #E2E8F0;  /* Standard border */
+  
+  /* Radii */
+  --card-radius: 20px;
+  --button-radius: 14px;
+  --input-radius: 14px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.05), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+  
+  /* Typography Sizes */
+  --font-hero: 52px;
+  --font-heading: 36px;
+  --font-section: 28px;
+  --font-card: 20px;
+  --font-body: 16px;
+  --font-caption: 14px;
+  --font-small: 12px;
+
+  transition-duration: 200ms;
+}
+
+/* ─── Role Scoped Accent Overrides ─── */
+[data-role="police"] {
+  --bg-app: #0F172A;        /* Dark municipal blue bg */
+  --bg-surface: #1E293B;    /* Card slate */
+  --border-color: #334155;
+  --primary: #3B82F6;
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+[data-role="emergency"] {
+  --primary: #EF4444;       /* Emergency Red */
+  --primary-light: #FEF2F2;
+}
+
+[data-role="flipkart"] {
+  --primary: #7C3AED;       /* Purple */
+  --secondary: #F97316;     /* Orange */
+}
+
+/* ─── Reset & Base ─── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: var(--bg-app);
+  color: var(--secondary);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-role="police"] body {
+  color: #F8FAFC;
+}
+
+/* ─── Card styling ─── */
+.premium-card {
+  background: var(--bg-surface);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  transition: all 200ms ease-out;
+}
+.premium-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* ─── Input & Buttons ─── */
+.premium-input {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--input-radius);
+  padding: 12px 16px;
+  font-size: var(--font-body);
+  font-weight: 500;
+  color: inherit;
+  transition: all 200ms ease-out;
+}
+.premium-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Custom select styling to prevent double arrows */
+select.premium-input {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e") !important;
+  background-position: right 1rem center !important;
+  background-repeat: no-repeat !important;
+  background-size: 1.25rem !important;
+  padding-right: 2.5rem !important;
+}
+select::-ms-expand {
+  display: none;
+}
+
+/* Custom scrollbar for lists */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Accessibility focus rings */
+input:focus-visible, select:focus-visible, button:focus-visible {
+  outline: 2px solid var(--primary) !important;
+  outline-offset: 2px !important;
+}
+
+
+.premium-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--font-body);
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: var(--button-radius);
+  transition: all 200ms ease-out;
+  cursor: pointer;
+  border: 1px solid transparent;
+  user-select: none;
+}
+
+.premium-btn-primary {
+  background: var(--primary);
+  color: #FFFFFF !important;
+}
+.premium-btn-primary:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+.premium-btn-primary:active {
+  transform: translateY(0);
+}
+
+.premium-btn-secondary {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  color: inherit;
+}
+.premium-btn-secondary:hover {
+  background: var(--bg-app);
+}
+
+/* ─── Animations ─── */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+.animate-shake {
+  animation: shake 400ms ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 200ms ease-out both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Spacing Utilities ─── */
+.space-x-4 { margin-left: 4px; }
+.space-x-8 { margin-left: 8px; }
+.space-x-12 { margin-left: 12px; }
+.space-x-16 { margin-left: 16px; }
+.space-x-24 { margin-left: 24px; }
+
+.space-y-4 > * + * { margin-top: 4px; }
+.space-y-8 > * + * { margin-top: 8px; }
+.space-y-12 > * + * { margin-top: 12px; }
+.space-y-16 > * + * { margin-top: 16px; }
+.space-y-24 > * + * { margin-top: 24px; }
+.space-y-32 > * + * { margin-top: 32px; }
+
+/* ─── Skeleton Loader ─── */
+.skeleton {
+  background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 8px;
+}
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ─── Toast Alerts ─── */
+.success-toast {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--success);
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+  z-index: 1000;
+}

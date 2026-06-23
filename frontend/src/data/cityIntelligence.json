@@ -1,0 +1,1178 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-23T02:55:40Z",
+    "source": "ASTRAM_DATA",
+    "total_events_processed": 8173,
+    "dataset": "Bengaluru Urban Incident Dataset"
+  },
+  "summary": {
+    "total_events": 8173,
+    "high_severity_events": 92,
+    "medium_severity_events": 5709,
+    "low_severity_events": 2372,
+    "average_global_risk_score": 0.4524,
+    "active_vs_resolved": {
+      "total": 8173,
+      "breakdown": {
+        "closed": {
+          "count": 7095,
+          "percentage": 86.81
+        },
+        "resolved": {
+          "count": 71,
+          "percentage": 0.87
+        },
+        "active": {
+          "count": 1007,
+          "percentage": 12.32
+        }
+      }
+    },
+    "average_duration_by_type_minutes": {
+      "ROAD_BLOCK": 7953.6,
+      "UNKNOWN": 22932.1,
+      "BREAKDOWN": 13544.9,
+      "ACCIDENT": 12077.8
+    },
+    "event_type_breakdown": {
+      "BREAKDOWN": 4896,
+      "UNKNOWN": 1549,
+      "ROAD_BLOCK": 1363,
+      "ACCIDENT": 365
+    }
+  },
+  "hotspotZones": [
+    {
+      "centroid_lat": 12.969,
+      "centroid_lon": 77.697,
+      "zone_name": "HAL Old Airport",
+      "incident_count": 120,
+      "high_priority_count": 120,
+      "road_closure_count": 2,
+      "density_score": 12.0
+    },
+    {
+      "centroid_lat": 12.969,
+      "centroid_lon": 77.589,
+      "zone_name": "Central Zone 2",
+      "incident_count": 113,
+      "high_priority_count": 106,
+      "road_closure_count": 15,
+      "density_score": 11.3
+    },
+    {
+      "centroid_lat": 12.978,
+      "centroid_lon": 77.571,
+      "zone_name": "Central Zone 2",
+      "incident_count": 103,
+      "high_priority_count": 0,
+      "road_closure_count": 11,
+      "density_score": 10.3
+    },
+    {
+      "centroid_lat": 13.041,
+      "centroid_lon": 77.517,
+      "zone_name": "Peenya",
+      "incident_count": 102,
+      "high_priority_count": 101,
+      "road_closure_count": 1,
+      "density_score": 10.2
+    },
+    {
+      "centroid_lat": 12.96,
+      "centroid_lon": 77.553,
+      "zone_name": "Central Zone 2",
+      "incident_count": 100,
+      "high_priority_count": 98,
+      "road_closure_count": 4,
+      "density_score": 10.0
+    },
+    {
+      "centroid_lat": 12.978,
+      "centroid_lon": 77.589,
+      "zone_name": "Central Zone 2",
+      "incident_count": 98,
+      "high_priority_count": 6,
+      "road_closure_count": 13,
+      "density_score": 9.8
+    },
+    {
+      "centroid_lat": 13.014,
+      "centroid_lon": 77.58,
+      "zone_name": "Sadashivanagar",
+      "incident_count": 95,
+      "high_priority_count": 92,
+      "road_closure_count": 2,
+      "density_score": 9.5
+    },
+    {
+      "centroid_lat": 13.041,
+      "centroid_lon": 77.625,
+      "zone_name": "Hennuru",
+      "incident_count": 95,
+      "high_priority_count": 95,
+      "road_closure_count": 6,
+      "density_score": 9.5
+    },
+    {
+      "centroid_lat": 13.095,
+      "centroid_lon": 77.598,
+      "zone_name": "Yelahanka",
+      "incident_count": 89,
+      "high_priority_count": 86,
+      "road_closure_count": 6,
+      "density_score": 8.9
+    },
+    {
+      "centroid_lat": 12.924,
+      "centroid_lon": 77.616,
+      "zone_name": "South Zone 2",
+      "incident_count": 87,
+      "high_priority_count": 85,
+      "road_closure_count": 3,
+      "density_score": 8.7
+    },
+    {
+      "centroid_lat": 12.915,
+      "centroid_lon": 77.589,
+      "zone_name": "South Zone 1",
+      "incident_count": 85,
+      "high_priority_count": 0,
+      "road_closure_count": 5,
+      "density_score": 8.5
+    },
+    {
+      "centroid_lat": 12.969,
+      "centroid_lon": 77.607,
+      "zone_name": "Ashok Nagar",
+      "incident_count": 84,
+      "high_priority_count": 74,
+      "road_closure_count": 7,
+      "density_score": 8.4
+    },
+    {
+      "centroid_lat": 12.951,
+      "centroid_lon": 77.544,
+      "zone_name": "Byatarayanapura",
+      "incident_count": 83,
+      "high_priority_count": 82,
+      "road_closure_count": 1,
+      "density_score": 8.3
+    },
+    {
+      "centroid_lat": 12.978,
+      "centroid_lon": 77.598,
+      "zone_name": "Cubbon Park",
+      "incident_count": 77,
+      "high_priority_count": 77,
+      "road_closure_count": 3,
+      "density_score": 7.7
+    },
+    {
+      "centroid_lat": 13.032,
+      "centroid_lon": 77.535,
+      "zone_name": "Yeshwanthpura",
+      "incident_count": 76,
+      "high_priority_count": 74,
+      "road_closure_count": 3,
+      "density_score": 7.6
+    },
+    {
+      "centroid_lat": 13.041,
+      "centroid_lon": 77.544,
+      "zone_name": "North Zone 2",
+      "incident_count": 74,
+      "high_priority_count": 74,
+      "road_closure_count": 7,
+      "density_score": 7.4
+    },
+    {
+      "centroid_lat": 12.996,
+      "centroid_lon": 77.58,
+      "zone_name": "Sadashivanagar",
+      "incident_count": 73,
+      "high_priority_count": 73,
+      "road_closure_count": 4,
+      "density_score": 7.3
+    },
+    {
+      "centroid_lat": 13.005,
+      "centroid_lon": 77.58,
+      "zone_name": "Sadashivanagar",
+      "incident_count": 70,
+      "high_priority_count": 58,
+      "road_closure_count": 3,
+      "density_score": 7.0
+    },
+    {
+      "centroid_lat": 12.915,
+      "centroid_lon": 77.625,
+      "zone_name": "South Zone 2",
+      "incident_count": 70,
+      "high_priority_count": 70,
+      "road_closure_count": 6,
+      "density_score": 7.0
+    },
+    {
+      "centroid_lat": 12.987,
+      "centroid_lon": 77.508,
+      "zone_name": "Kamakshipalya",
+      "incident_count": 69,
+      "high_priority_count": 69,
+      "road_closure_count": 1,
+      "density_score": 6.9
+    }
+  ],
+  "riskZones": [
+    {
+      "zone": "Central Zone 2",
+      "incident_count": 623,
+      "high_priority_count": 335,
+      "road_closure_count": 54,
+      "average_risk_score": 0.5478,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "West Zone 2",
+      "incident_count": 358,
+      "high_priority_count": 295,
+      "road_closure_count": 16,
+      "average_risk_score": 0.5308,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "North Zone 2",
+      "incident_count": 413,
+      "high_priority_count": 327,
+      "road_closure_count": 22,
+      "average_risk_score": 0.5277,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "South Zone 2",
+      "incident_count": 354,
+      "high_priority_count": 265,
+      "road_closure_count": 18,
+      "average_risk_score": 0.5273,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "West Zone 1",
+      "incident_count": 433,
+      "high_priority_count": 272,
+      "road_closure_count": 29,
+      "average_risk_score": 0.5093,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "North Zone 1",
+      "incident_count": 318,
+      "high_priority_count": 253,
+      "road_closure_count": 32,
+      "average_risk_score": 0.5008,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Central Zone 1",
+      "incident_count": 269,
+      "high_priority_count": 204,
+      "road_closure_count": 38,
+      "average_risk_score": 0.4885,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Byatarayanapura",
+      "incident_count": 163,
+      "high_priority_count": 150,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4581,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Yeshwanthpura",
+      "incident_count": 153,
+      "high_priority_count": 139,
+      "road_closure_count": 5,
+      "average_risk_score": 0.4573,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Halasuru Gate",
+      "incident_count": 148,
+      "high_priority_count": 107,
+      "road_closure_count": 27,
+      "average_risk_score": 0.4571,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Hebbala",
+      "incident_count": 62,
+      "high_priority_count": 61,
+      "road_closure_count": 4,
+      "average_risk_score": 0.4534,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "HAL Old Airport",
+      "incident_count": 227,
+      "high_priority_count": 198,
+      "road_closure_count": 13,
+      "average_risk_score": 0.4533,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Chamarajpet",
+      "incident_count": 123,
+      "high_priority_count": 80,
+      "road_closure_count": 24,
+      "average_risk_score": 0.4522,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "HSR Layout",
+      "incident_count": 67,
+      "high_priority_count": 65,
+      "road_closure_count": 4,
+      "average_risk_score": 0.452,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Sadashivanagar",
+      "incident_count": 163,
+      "high_priority_count": 121,
+      "road_closure_count": 14,
+      "average_risk_score": 0.4503,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Kodigehalli",
+      "incident_count": 180,
+      "high_priority_count": 157,
+      "road_closure_count": 10,
+      "average_risk_score": 0.4489,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Yelahanka",
+      "incident_count": 186,
+      "high_priority_count": 136,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4449,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Jeevanbheemanagar",
+      "incident_count": 82,
+      "high_priority_count": 72,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4442,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Shivajinagar",
+      "incident_count": 57,
+      "high_priority_count": 47,
+      "road_closure_count": 8,
+      "average_risk_score": 0.444,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Banaswadi",
+      "incident_count": 131,
+      "high_priority_count": 108,
+      "road_closure_count": 5,
+      "average_risk_score": 0.4419,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Madiwala",
+      "incident_count": 64,
+      "high_priority_count": 55,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4406,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "East Zone 1",
+      "incident_count": 253,
+      "high_priority_count": 153,
+      "road_closure_count": 15,
+      "average_risk_score": 0.4379,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "J.P. Nagar",
+      "incident_count": 85,
+      "high_priority_count": 66,
+      "road_closure_count": 7,
+      "average_risk_score": 0.435,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Kamakshipalya",
+      "incident_count": 139,
+      "high_priority_count": 117,
+      "road_closure_count": 7,
+      "average_risk_score": 0.4349,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Cubbon Park",
+      "incident_count": 126,
+      "high_priority_count": 91,
+      "road_closure_count": 10,
+      "average_risk_score": 0.4348,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Ashok Nagar",
+      "incident_count": 93,
+      "high_priority_count": 74,
+      "road_closure_count": 7,
+      "average_risk_score": 0.4321,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "High ground",
+      "incident_count": 113,
+      "high_priority_count": 65,
+      "road_closure_count": 16,
+      "average_risk_score": 0.4283,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Jalahalli",
+      "incident_count": 104,
+      "high_priority_count": 77,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4272,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "K.G. Halli",
+      "incident_count": 30,
+      "high_priority_count": 17,
+      "road_closure_count": 9,
+      "average_risk_score": 0.4247,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "zone": "Peenya",
+      "incident_count": 109,
+      "high_priority_count": 79,
+      "road_closure_count": 6,
+      "average_risk_score": 0.4228,
+      "risk_level": "MEDIUM"
+    }
+  ],
+  "blockedCorridors": [
+    {
+      "corridor": "Mysore Road",
+      "stress_score": 0.407,
+      "road_closures": 82,
+      "total_incidents": 743,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Bellary Road 2",
+      "stress_score": 0.395,
+      "road_closures": 12,
+      "total_incidents": 379,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Varthur Road",
+      "stress_score": 0.394,
+      "road_closures": 9,
+      "total_incidents": 77,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Tumkur Road",
+      "stress_score": 0.391,
+      "road_closures": 12,
+      "total_incidents": 458,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Bellary Road 1",
+      "stress_score": 0.388,
+      "road_closures": 33,
+      "total_incidents": 610,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "ORR East 1",
+      "stress_score": 0.379,
+      "road_closures": 18,
+      "total_incidents": 244,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "ORR North 1",
+      "stress_score": 0.379,
+      "road_closures": 22,
+      "total_incidents": 275,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Old Madras Road",
+      "stress_score": 0.378,
+      "road_closures": 12,
+      "total_incidents": 263,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Hosur Road",
+      "stress_score": 0.371,
+      "road_closures": 17,
+      "total_incidents": 298,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Magadi Road",
+      "stress_score": 0.369,
+      "road_closures": 10,
+      "total_incidents": 245,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Old Airport Road",
+      "stress_score": 0.366,
+      "road_closures": 6,
+      "total_incidents": 76,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "West of Chord Road",
+      "stress_score": 0.364,
+      "road_closures": 11,
+      "total_incidents": 174,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "ORR North 2",
+      "stress_score": 0.362,
+      "road_closures": 10,
+      "total_incidents": 235,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Airport New South Road",
+      "stress_score": 0.36,
+      "road_closures": 7,
+      "total_incidents": 67,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "ORR West 1",
+      "stress_score": 0.357,
+      "road_closures": 5,
+      "total_incidents": 168,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "CBD 2",
+      "stress_score": 0.354,
+      "road_closures": 7,
+      "total_incidents": 104,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "CBD 1",
+      "stress_score": 0.342,
+      "road_closures": 3,
+      "total_incidents": 26,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Bannerghata Road",
+      "stress_score": 0.334,
+      "road_closures": 7,
+      "total_incidents": 209,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "Hennur Main Road",
+      "stress_score": 0.333,
+      "road_closures": 6,
+      "total_incidents": 96,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "IRR(Thanisandra road)",
+      "stress_score": 0.31,
+      "road_closures": 6,
+      "total_incidents": 95,
+      "status": "BLOCKED"
+    },
+    {
+      "corridor": "ORR East 2",
+      "stress_score": 0.303,
+      "road_closures": 3,
+      "total_incidents": 187,
+      "status": "BLOCKED"
+    }
+  ],
+  "safeCorridors": [],
+  "highDensityIntersections": [
+    {
+      "junction": "MysoreRd-RingRdJunc(Nayandanahallii)",
+      "centroid_lat": 12.944787,
+      "centroid_lon": 77.527305,
+      "incident_count": 19,
+      "road_closure_count": 0,
+      "high_priority_count": 18,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "HebbalFlyoverJunc",
+      "centroid_lat": 13.042259,
+      "centroid_lon": 77.590922,
+      "incident_count": 28,
+      "road_closure_count": 4,
+      "high_priority_count": 28,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "SilkBoardJunc",
+      "centroid_lat": 12.917013,
+      "centroid_lon": 77.622874,
+      "incident_count": 33,
+      "road_closure_count": 4,
+      "high_priority_count": 33,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "Sumanhalli",
+      "centroid_lat": 12.986788,
+      "centroid_lon": 77.520432,
+      "incident_count": 16,
+      "road_closure_count": 1,
+      "high_priority_count": 16,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "VeerannapalyaJunction(BEL,HO)",
+      "centroid_lat": 13.041578,
+      "centroid_lon": 77.61366,
+      "incident_count": 30,
+      "road_closure_count": 7,
+      "high_priority_count": 30,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "K R Circle",
+      "centroid_lat": 12.976696,
+      "centroid_lon": 77.586048,
+      "incident_count": 31,
+      "road_closure_count": 9,
+      "high_priority_count": 0,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "CMP GateJunc",
+      "centroid_lat": 12.957914,
+      "centroid_lon": 77.605855,
+      "incident_count": 20,
+      "road_closure_count": 3,
+      "high_priority_count": 20,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "YelhankaCircle",
+      "centroid_lat": 13.094322,
+      "centroid_lon": 77.595927,
+      "incident_count": 34,
+      "road_closure_count": 0,
+      "high_priority_count": 31,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "MekhriCircle",
+      "centroid_lat": 13.014602,
+      "centroid_lon": 77.583981,
+      "incident_count": 64,
+      "road_closure_count": 1,
+      "high_priority_count": 63,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "SantheCircle",
+      "centroid_lat": 13.09747,
+      "centroid_lon": 77.598195,
+      "incident_count": 25,
+      "road_closure_count": 5,
+      "high_priority_count": 25,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "BangaloreBodyBuildersJunc",
+      "centroid_lat": 12.95908,
+      "centroid_lon": 77.555492,
+      "incident_count": 19,
+      "road_closure_count": 0,
+      "high_priority_count": 19,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "LeprosyhospitalJunc",
+      "centroid_lat": 12.975538,
+      "centroid_lon": 77.56424,
+      "incident_count": 21,
+      "road_closure_count": 3,
+      "high_priority_count": 21,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "AyyappaTempleJunc",
+      "centroid_lat": 12.923716,
+      "centroid_lon": 77.618662,
+      "incident_count": 49,
+      "road_closure_count": 1,
+      "high_priority_count": 48,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "HennurRoad-ORR Junc",
+      "centroid_lat": 13.029221,
+      "centroid_lon": 77.631699,
+      "incident_count": 17,
+      "road_closure_count": 0,
+      "high_priority_count": 17,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "YeshwanthpuraCircle",
+      "centroid_lat": 13.017761,
+      "centroid_lon": 77.556973,
+      "incident_count": 38,
+      "road_closure_count": 1,
+      "high_priority_count": 36,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "GokuldasImagesJunc",
+      "centroid_lat": 13.030656,
+      "centroid_lon": 77.536423,
+      "incident_count": 28,
+      "road_closure_count": 0,
+      "high_priority_count": 28,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "BigBazaarJunction(OldMadrasRd)",
+      "centroid_lat": 12.991387,
+      "centroid_lon": 77.657421,
+      "incident_count": 26,
+      "road_closure_count": 1,
+      "high_priority_count": 24,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "KoramangalaWaterTankJunc",
+      "centroid_lat": 12.92734,
+      "centroid_lon": 77.620973,
+      "incident_count": 29,
+      "road_closure_count": 0,
+      "high_priority_count": 29,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "TownhallJunction",
+      "centroid_lat": 12.963982,
+      "centroid_lon": 77.584377,
+      "incident_count": 30,
+      "road_closure_count": 2,
+      "high_priority_count": 30,
+      "criticality_score": 1.0
+    },
+    {
+      "junction": "HesaraghattaJunction",
+      "centroid_lat": 13.045216,
+      "centroid_lon": 77.507432,
+      "incident_count": 30,
+      "road_closure_count": 1,
+      "high_priority_count": 28,
+      "criticality_score": 1.0
+    }
+  ],
+  "corridorStress": [
+    {
+      "corridor": "Mysore Road",
+      "total_incidents": 743,
+      "road_closures": 82,
+      "high_priority": 741,
+      "breakdowns": 565,
+      "accidents": 15,
+      "stress_score": 0.407
+    },
+    {
+      "corridor": "Bellary Road 2",
+      "total_incidents": 379,
+      "road_closures": 12,
+      "high_priority": 379,
+      "breakdowns": 269,
+      "accidents": 42,
+      "stress_score": 0.395
+    },
+    {
+      "corridor": "Varthur Road",
+      "total_incidents": 77,
+      "road_closures": 9,
+      "high_priority": 77,
+      "breakdowns": 53,
+      "accidents": 0,
+      "stress_score": 0.394
+    },
+    {
+      "corridor": "Tumkur Road",
+      "total_incidents": 458,
+      "road_closures": 12,
+      "high_priority": 454,
+      "breakdowns": 383,
+      "accidents": 16,
+      "stress_score": 0.391
+    },
+    {
+      "corridor": "Bellary Road 1",
+      "total_incidents": 610,
+      "road_closures": 33,
+      "high_priority": 610,
+      "breakdowns": 449,
+      "accidents": 20,
+      "stress_score": 0.388
+    },
+    {
+      "corridor": "ORR East 1",
+      "total_incidents": 244,
+      "road_closures": 18,
+      "high_priority": 244,
+      "breakdowns": 154,
+      "accidents": 8,
+      "stress_score": 0.379
+    },
+    {
+      "corridor": "ORR North 1",
+      "total_incidents": 275,
+      "road_closures": 22,
+      "high_priority": 275,
+      "breakdowns": 153,
+      "accidents": 19,
+      "stress_score": 0.379
+    },
+    {
+      "corridor": "Old Madras Road",
+      "total_incidents": 263,
+      "road_closures": 12,
+      "high_priority": 263,
+      "breakdowns": 184,
+      "accidents": 7,
+      "stress_score": 0.378
+    },
+    {
+      "corridor": "Hosur Road",
+      "total_incidents": 298,
+      "road_closures": 17,
+      "high_priority": 298,
+      "breakdowns": 170,
+      "accidents": 18,
+      "stress_score": 0.371
+    },
+    {
+      "corridor": "Magadi Road",
+      "total_incidents": 245,
+      "road_closures": 10,
+      "high_priority": 245,
+      "breakdowns": 171,
+      "accidents": 0,
+      "stress_score": 0.369
+    },
+    {
+      "corridor": "Old Airport Road",
+      "total_incidents": 76,
+      "road_closures": 6,
+      "high_priority": 76,
+      "breakdowns": 40,
+      "accidents": 3,
+      "stress_score": 0.366
+    },
+    {
+      "corridor": "West of Chord Road",
+      "total_incidents": 174,
+      "road_closures": 11,
+      "high_priority": 174,
+      "breakdowns": 105,
+      "accidents": 1,
+      "stress_score": 0.364
+    },
+    {
+      "corridor": "ORR North 2",
+      "total_incidents": 235,
+      "road_closures": 10,
+      "high_priority": 235,
+      "breakdowns": 147,
+      "accidents": 3,
+      "stress_score": 0.362
+    },
+    {
+      "corridor": "Airport New South Road",
+      "total_incidents": 67,
+      "road_closures": 7,
+      "high_priority": 67,
+      "breakdowns": 31,
+      "accidents": 1,
+      "stress_score": 0.36
+    },
+    {
+      "corridor": "ORR West 1",
+      "total_incidents": 168,
+      "road_closures": 5,
+      "high_priority": 168,
+      "breakdowns": 105,
+      "accidents": 2,
+      "stress_score": 0.357
+    },
+    {
+      "corridor": "CBD 2",
+      "total_incidents": 104,
+      "road_closures": 7,
+      "high_priority": 104,
+      "breakdowns": 51,
+      "accidents": 3,
+      "stress_score": 0.354
+    },
+    {
+      "corridor": "CBD 1",
+      "total_incidents": 26,
+      "road_closures": 3,
+      "high_priority": 26,
+      "breakdowns": 9,
+      "accidents": 0,
+      "stress_score": 0.342
+    },
+    {
+      "corridor": "Bannerghata Road",
+      "total_incidents": 209,
+      "road_closures": 7,
+      "high_priority": 209,
+      "breakdowns": 93,
+      "accidents": 5,
+      "stress_score": 0.334
+    },
+    {
+      "corridor": "Hennur Main Road",
+      "total_incidents": 96,
+      "road_closures": 6,
+      "high_priority": 96,
+      "breakdowns": 34,
+      "accidents": 3,
+      "stress_score": 0.333
+    },
+    {
+      "corridor": "IRR(Thanisandra road)",
+      "total_incidents": 95,
+      "road_closures": 6,
+      "high_priority": 95,
+      "breakdowns": 24,
+      "accidents": 0,
+      "stress_score": 0.31
+    },
+    {
+      "corridor": "ORR East 2",
+      "total_incidents": 187,
+      "road_closures": 3,
+      "high_priority": 187,
+      "breakdowns": 56,
+      "accidents": 2,
+      "stress_score": 0.303
+    }
+  ],
+  "peakIncidentWindows": {
+    "by_hour": [
+      {
+        "hour": 21,
+        "label": "21:00 – 21:59",
+        "incident_count": 817,
+        "percentage": 10.0
+      },
+      {
+        "hour": 20,
+        "label": "20:00 – 20:59",
+        "incident_count": 685,
+        "percentage": 8.38
+      },
+      {
+        "hour": 6,
+        "label": "06:00 – 06:59",
+        "incident_count": 662,
+        "percentage": 8.1
+      },
+      {
+        "hour": 5,
+        "label": "05:00 – 05:59",
+        "incident_count": 661,
+        "percentage": 8.09
+      },
+      {
+        "hour": 22,
+        "label": "22:00 – 22:59",
+        "incident_count": 589,
+        "percentage": 7.21
+      },
+      {
+        "hour": 19,
+        "label": "19:00 – 19:59",
+        "incident_count": 584,
+        "percentage": 7.15
+      },
+      {
+        "hour": 4,
+        "label": "04:00 – 04:59",
+        "incident_count": 560,
+        "percentage": 6.85
+      },
+      {
+        "hour": 23,
+        "label": "23:00 – 23:59",
+        "incident_count": 504,
+        "percentage": 6.17
+      },
+      {
+        "hour": 7,
+        "label": "07:00 – 07:59",
+        "incident_count": 482,
+        "percentage": 5.9
+      },
+      {
+        "hour": 0,
+        "label": "00:00 – 00:59",
+        "incident_count": 421,
+        "percentage": 5.15
+      }
+    ],
+    "recurring_zone_windows": [
+      {
+        "zone": "Non-corridor",
+        "hour": 6,
+        "label": "06:00 – 06:59",
+        "incident_count": 207
+      },
+      {
+        "zone": "Non-corridor",
+        "hour": 21,
+        "label": "21:00 – 21:59",
+        "incident_count": 207
+      },
+      {
+        "zone": "Non-corridor",
+        "hour": 7,
+        "label": "07:00 – 07:59",
+        "incident_count": 152
+      },
+      {
+        "zone": "Non-corridor",
+        "hour": 22,
+        "label": "22:00 – 22:59",
+        "incident_count": 150
+      },
+      {
+        "zone": "Non-corridor",
+        "hour": 5,
+        "label": "05:00 – 05:59",
+        "incident_count": 133
+      }
+    ]
+  },
+  "simulationResults": [
+    {
+      "scenario": "ROAD_CLOSURE_MG_ROAD",
+      "impact_before": {
+        "avg_congestion": 0.5
+      },
+      "impact_after": {
+        "avg_congestion": 0.35
+      },
+      "improvement": {
+        "reduction_percent": 30
+      },
+      "recommendation": [
+        "Redirect traffic from MG Road via Residency Road",
+        "Increase signal timing by 20% on Alternative intersections",
+        "Restrict commercial heavy vehicles along the redirect route during peaks"
+      ]
+    },
+    {
+      "scenario": "ROAD_CLOSURE_OUTER_RING_ROAD",
+      "impact_before": {
+        "avg_congestion": 0.5
+      },
+      "impact_after": {
+        "avg_congestion": 0.35
+      },
+      "improvement": {
+        "reduction_percent": 30
+      },
+      "recommendation": [
+        "Redirect traffic from Outer Ring Road via Sarjapur Road",
+        "Increase signal timing by 20% on Alternative intersections",
+        "Restrict commercial heavy vehicles along the redirect route during peaks"
+      ]
+    },
+    {
+      "scenario": "ROAD_CLOSURE_RICHMOND_ROAD",
+      "impact_before": {
+        "avg_congestion": 0.5
+      },
+      "impact_after": {
+        "avg_congestion": 0.35
+      },
+      "improvement": {
+        "reduction_percent": 30
+      },
+      "recommendation": [
+        "Redirect traffic from Richmond Road via Brigade Road",
+        "Increase signal timing by 20% on Alternative intersections",
+        "Restrict commercial heavy vehicles along the redirect route during peaks"
+      ]
+    },
+    {
+      "scenario": "REROUTING_OUTER_RING_ROAD",
+      "impact_before": {
+        "avg_congestion": 0.52
+      },
+      "impact_after": {
+        "avg_congestion": 0.36
+      },
+      "improvement": {
+        "reduction_percent": 31
+      },
+      "recommendation": [
+        "Divert 30% of traffic from Outer Ring Road to alternate channels: Sarjapur Road, Old Airport Road",
+        "Enable digital VMS boards displaying travel times for alternative routes",
+        "Deploy traffic wardens to assist with manual signaling at merger junctions"
+      ]
+    },
+    {
+      "scenario": "REDISTRIBUTION_MG_ROAD",
+      "impact_before": {
+        "avg_congestion": 0.5
+      },
+      "impact_after": {
+        "avg_congestion": 0.42
+      },
+      "improvement": {
+        "reduction_percent": 16
+      },
+      "recommendation": [
+        "Divert 30.0% of flow from MG Road onto Residency Road, Brigade Road",
+        "Configure adaptive traffic signal control coordination along all target corridors",
+        "Broadcast advisory notice via citizen safety app channels"
+      ]
+    }
+  ],
+  "explanationLayer": [
+    "City-wide traffic is operating within normal incident parameters.",
+    "Congestion stress is heavily concentrated in the 'Central Zone 2' zone."
+  ]
+}

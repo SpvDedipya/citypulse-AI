@@ -1,0 +1,5 @@
+com\citypulse\backend\config\CorsConfig.class
+com\citypulse\backend\controller\DecisionController.class
+com\citypulse\backend\controller\HealthController.class
+com\citypulse\backend\config\CorsConfig$1.class
+com\citypulse\backend\BackendApplication.class
